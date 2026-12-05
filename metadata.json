@@ -1,0 +1,6 @@
+{
+  "name": "Ikka Fashion",
+  "description": "Luxury women's boutique for botanical beauty, salon hair care, structured handbags, and smart lifestyle wearables in Durgapur, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
